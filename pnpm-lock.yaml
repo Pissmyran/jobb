@@ -193,7 +193,7 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       wrangler:
-        specifier: ^4.172.0
+        specifier: ^4.172.1
         version: 4.173.1(@types/node@18.19.130)(vitest@5.1.2(@types/node@18.19.130)(vite@8.4.2(@types/node@18.19.130)(esbuild@0.28.2)))
 
   apps/web:
@@ -209,7 +209,7 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(@types/node@18.19.130)(vite@8.4.2(@types/node@18.19.130)(esbuild@0.28.2))
       wrangler:
-        specifier: ^4.172.0
+        specifier: ^4.172.1
         version: 4.173.1(@types/node@18.19.130)(vitest@5.1.2(@types/node@18.19.130)(vite@8.4.2(@types/node@18.19.130)(esbuild@0.28.2)))
 
 packages:
