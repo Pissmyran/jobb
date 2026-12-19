@@ -7,7 +7,7 @@
 #
 # BROWSER_MODE=bundled (default) uses the Chrome installed below, so job
 # searches work without any Cloudflare account.
-FROM node:26.15.1-trixie-slim@sha256:733cc443cf6497f7bbaa3e522c0367f36a806b53713eae68cbc28bfbc5e8849b
+FROM node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e
 
 ENV NODE_ENV=production \
     WRANGLER_SEND_METRICS=false \
